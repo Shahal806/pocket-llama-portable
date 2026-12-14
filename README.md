@@ -11,3 +11,11 @@ Run Qwen2.5 1.5B on a Windows x64 PC from a USB drive or a regular folder. This 
 You only need the internet for the downloads. To verify offline operation, disconnect after setup and send a new test prompt. The launcher listens only on your own PC. Don’t enter passwords or other secrets; the browser may retain chat history.
 
 See [Troubleshooting](docs/troubleshooting.md) if anything fails.
+
+## Optional: full Qwen4-35B-A3B
+
+This is a separate setup for people who want to run Qwen4-35B-A3B. It does not replace the Qwen2.5 1.5B download or use `Start Local AI.cmd`.
+
+- [Full model files on Hugging Face](https://huggingface.co/buckets/sharah/Qwen4-35B-A3B-bucket): 59 files, about 114 GB total. The weights are split across Safetensors files, not a single GGUF. The files stay on Hugging Face and are not included in this GitHub ZIP.
+- [Qwen’s official model card and Quickstart](https://huggingface.co/Qwen/Qwen4-35B-A3B#quickstart): choose a supported runtime and check its memory and storage requirements before downloading. Having 114 GB free on disk does not tell you whether the model will run comfortably.
+- If you already use [Strata](https://www.stratat.com/en/releases/v0.2.30), its **Qwen4-35B-A3B Compact** build is a separate, smaller download. Start with that if Strata says it fits your hardware.
