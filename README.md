@@ -1,4 +1,34 @@
-# Pocket Llama for Windows
+# Pocket Llama
+
+Offline chat for Windows x64. The portable edition includes the Qwen2.5 1.5B Instruct model, a CPU build of llama.cpp and a desktop window. Keep the extracted folder on your PC or a removable drive.
+
+![Pocket Llama desktop](docs/pocket.png)
+
+## Portable edition
+
+1. Open [Releases](https://github.com/Shahal806/pocket-llama-portable/releases) and download **Pocket-Llama-Windows-x64.zip**. Allow about 3 GB of free disk space while extracting.
+2. Extract the entire ZIP. Keep the model, runtime and _internal folders next to **Pocket Llama.exe**.
+3. Open **Pocket Llama.exe**. The app verifies the model at startup, which can take longer on USB. When the status reads **Local**, type a message and press Enter.
+
+The executable is unsigned. Compare your download with SHA256SUMS.txt using PowerShell `Get-FileHash .\Pocket-Llama-Windows-x64.zip`. The GitHub source ZIP contains code only.
+
+**Shift+Enter** inserts a new line. **Esc** stops generation. **Ctrl+S** saves a text transcript. **Ctrl+N** clears the conversation. Save any work you need before closing. Recent complete turns are sent to the model within a small context budget. Earlier text stays visible even when it no longer fits.
+
+The desktop app starts a local server on 127.0.0.1 with a fresh session key and the web interface disabled. It sends no chat to an external service. It does not execute generated commands, read your documents, or automatically save chat files. A small model can give incorrect answers. Check important output independently.
+
+## Model only
+
+Download **qwen2.5-1.5b-instruct-q4_k_m.gguf** from Releases for an existing GGUF runtime. The file is 1,117,320,736 bytes and uses the Qwen team's original weights under Apache 2.0. [Licenses and sources](docs/NOTICES.md).
+
+```text
+SHA-256  6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e
+```
+
+## Build and test
+
+Use Windows x64 and Python 3.13 inside a fresh virtual environment. Run `python -m pip install -r requirements.txt`, then `python -m unittest -v`. Run `python -m tools.build` with at least 6 GB of free disk space and internet access. It downloads the pinned weights and CPU runtime, verifies their hashes, builds the ZIP and runs an offline reference question using the extracted executable. Outputs go in releases/.
+
+## Manual browser launcher
 
 Run Qwen2.5 1.5B on a Windows x64 PC from a USB drive or a regular folder. This repository contains the launcher and instructions. The model is hosted on Hugging Face, not included in the GitHub ZIP.
 
