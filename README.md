@@ -30,7 +30,7 @@ Use Windows x64 and Python 3.13 inside a fresh virtual environment. Run `python 
 
 ## Manual browser launcher
 
-Run Qwen2.5 1.5B on a Windows x64 PC from a USB drive or a regular folder. This repository contains the launcher and instructions. The model is hosted on Hugging Face, not included in the GitHub ZIP.
+Run Qwen2.5 1.5B on a Windows x64 PC from a USB drive or a regular folder. This manual route starts with **Code → Download ZIP**, which contains source and launcher scripts only. Download the runtime and model separately for this route. For the complete desktop bundle with both already inside, use [Pocket-Llama-Windows-x64.zip](https://github.com/Shahal806/pocket-llama-portable/releases/download/v1.0.0/Pocket-Llama-Windows-x64.zip) from Releases.
 
 1. Download this repository using **Code → Download ZIP**, then extract it.
 2. Download the Windows **CPU x64** build from [llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases) and extract it into a folder on your USB drive or PC. Keep the executable and DLLs together.
